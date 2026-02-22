@@ -17,3 +17,4 @@ Project scope and initial pipeline implementation were discussed.
 #### Action Items
   - Discuss and finalize the project scope with the advisor
   - Continue refining segmentation results with SAM 3
+  - Finalize the project plan
