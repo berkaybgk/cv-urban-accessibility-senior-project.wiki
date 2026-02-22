@@ -8,7 +8,7 @@ Project scope and initial pipeline implementation were discussed.
   - Discussed the scope and boundaries of the project
   - Need to finalize and confirm with the advisor in the next meeting
 - Pipeline Implementation
-  - Built the data pipeline: fetches street view images via the Google Street View API and uploads them to a cloud storage bucket##
+  - Built the data pipeline: fetches street view images via the Google Street View API and uploads them to a cloud storage bucket
 #### Segmentation Model Exploration
   - Tried multiple segmentation models and compared results in notebooks
   - Models explored include Mask2Former, SegFormer, Grounded SAM 2, and SAM 3
