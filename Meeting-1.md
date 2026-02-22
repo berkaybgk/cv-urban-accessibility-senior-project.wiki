@@ -1,4 +1,4 @@
-# Meeting 2 – February 21, 2026
+# Meeting 1 – February 21, 2026
 
 **Participants:** Talha Özdoğan, Berkay Gök
 
