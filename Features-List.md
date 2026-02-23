@@ -4,12 +4,14 @@ Potential accessibility criteria to detect and score from Google Street View ima
 
 ## 1. Sidewalk Obstructions
 
-#### 1.1 Fixed Infrastructure
+#### 1.1 Fixed Obstructions
 - [ ] Utility poles / signposts
 - [ ] Fire hydrants
 - [ ] Utility boxes / electrical cabinets
 - [ ] Bollards
 - [ ] Street furniture (benches, phone booths, ATMs)
+- [ ] Trees
+
 
 #### 1.2 Temporary / Movable Objects
 - [ ] Construction blocking the pedestrian path
@@ -19,8 +21,6 @@ Potential accessibility criteria to detect and score from Google Street View ima
 - [ ] Street vendors / stalls
 - [ ] Outdoor dining furniture (tables, chairs, barriers)
 
-#### 1.3 Natural Obstructions
-- [ ] Trees
 
 ## 2. Sidewalk Properties
 
@@ -65,3 +65,63 @@ Potential accessibility criteria to detect and score from Google Street View ima
 - [ ] Building density
 - [ ] Excessive turns
 - [ ] Buffer zone between sidewalk and road
+
+
+-----
+
+# Potential Queries to Match in Our Extracted Images
+
+## Forward/Backward Facing Images
+### Sidewalk Continuity
+
+- sidewalk
+- missing or interrupted sidewalk
+- fully blocked sidewalk path
+
+### Surface & Slope
+
+- sloped sidewalk
+- uneven or damaged sidewalk surface
+
+### Crossings & Traffic Interface
+
+- marked pedestrian crossing
+- faded or missing pedestrian crossing
+- curb ramp at crossing
+- pedestrian traffic signal
+- road with multiple lanes to cross
+- sidewalk exposed to fast-moving traffic
+
+### Wayfinding
+
+- tactile paving or detectable warning surface
+
+
+## Left/Right Facing Images
+### Obstructions
+
+- fixed obstruction on sidewalk
+- temporary obstruction on sidewalk
+- parked vehicle or scooter on sidewalk
+
+### Surface & Drainage
+
+damaged or uneven sidewalk surface
+- puddle or standing water on sidewalk
+- cobblestone or irregular paving
+
+### Dimensions & Slope
+
+- very narrow sidewalk
+- cross-sloped sidewalk
+
+### Buffer & Road Interface
+
+- no buffer between sidewalk and road
+- buffer zone between sidewalk and road
+
+### Accessibility Infrastructure
+
+- tactile paving or detectable warning surface
+- curb ramp at crossing
+- damaged or non-compliant curb ramp
