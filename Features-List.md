@@ -9,13 +9,13 @@ Potential accessibility criteria to detect and score from Google Street View ima
 - [ ] Fire hydrants
 - [x] Utility boxes / electrical cabinets
 - [x] Bollards
-- [ ] Street furniture (benches, phone booths, ATMs)
+- [x] Street furniture (benches, phone booths, ATMs)
 - [x] Trees
 
 
 #### 1.2 Temporary / Movable Objects
 - [ ] Construction blocking the pedestrian path
-- [ ] Trash containers / dumpsters
+- [x] Trash containers / dumpsters
 - [ ] Parked vehicles on the sidewalk (cars, motorcycles)
 - [ ] Parked e-scooters / bicycles
 - [ ] Street vendors / stalls
