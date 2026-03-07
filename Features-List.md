@@ -5,12 +5,12 @@ Potential accessibility criteria to detect and score from Google Street View ima
 ## 1. Sidewalk Obstructions
 
 #### 1.1 Fixed Obstructions
-- [ ] Utility poles / signposts
+- [x] Utility poles / signposts
 - [ ] Fire hydrants
-- [ ] Utility boxes / electrical cabinets
-- [ ] Bollards
+- [x] Utility boxes / electrical cabinets
+- [x] Bollards
 - [ ] Street furniture (benches, phone booths, ATMs)
-- [ ] Trees
+- [x] Trees
 
 
 #### 1.2 Temporary / Movable Objects
